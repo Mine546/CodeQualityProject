@@ -1,0 +1,20 @@
+
+Loud noise warning, turn down volume.
+In terminal, in the folder that has main.js: >npm install
+Create config.js with lines:
+const TOKEN = 'your.token';
+exports.TOKEN = TOKEN;
+:as specified in the readme. (Head to ipinfo.io and create an account to get a token)
+In the folder that has main.js, and after npm install: >npm start
+The item will appear and will minimise into the taskbar tray when out of focus. 
+I left the default prayer times, but if you go to settings you can change to custom settings.
+Ensure that a name is entered in the text box to the left of the time select. Once a new time
+has been created, if you go back to the main page, it will reflect the new time. When the time
+reaches the reminder time, the notify.wav will play, and a system notification will appear with
+the name of the time. If you close the application using control c and reopen it with npm start,
+it will open with the settings that it last had. If it was left on prayer time, it will reopen
+in prayer time. If it was left on custom time, it will reopen in custom time. If you make a
+mistake with the alarms set, you can delete them only in the same session they were created,
+and if you want to make a new reminder, then it will delete all previous reminders, and they 
+will have to be added manually. Sound effect for alarm can manually be replaced by changing the
+notify.wav to another .wav file.
